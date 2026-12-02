@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { ContactPageView } from "../../contact/page";
+import { ContactPageView } from "../../views/ContactPageView";
 import type { LanguageCode } from "../../constants/content";
 import { createPageMetadata } from "../../constants/seo";
 

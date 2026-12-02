@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { HomePageView } from "../page";
+import { HomePageView } from "../views/HomePageView";
 import type { LanguageCode } from "../constants/content";
 import { createPageMetadata } from "../constants/seo";
 

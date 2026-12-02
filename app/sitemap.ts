@@ -7,6 +7,7 @@ const defaultLastModified = "2026-05-23";
 
 const routes = [
   { path: "", changeFrequency: "weekly" as const, priority: 1 },
+  { path: "/classroom-videos", changeFrequency: "monthly" as const, priority: 0.7 },
   { path: "/about", changeFrequency: "monthly" as const, priority: 0.8 },
   { path: "/programs", changeFrequency: "weekly" as const, priority: 0.9 },
   { path: "/pricing", changeFrequency: "weekly" as const, priority: 0.9 },

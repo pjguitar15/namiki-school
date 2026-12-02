@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { PricingPageView } from "../../pricing/page";
+import { PricingPageView } from "../../views/PricingPageView";
 import type { LanguageCode } from "../../constants/content";
 import { createPageMetadata } from "../../constants/seo";
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { AboutPageView } from "../../about/page";
+import { AboutPageView } from "../../views/AboutPageView";
 import { LANGUAGE_CONTENT, type LanguageCode } from "../../constants/content";
 import { createPageMetadata } from "../../constants/seo";
 

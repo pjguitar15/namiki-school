@@ -1,0 +1,86 @@
+.player[open] {
+  animation: player-in 200ms ease-out both;
+}
+
+.player[open]::backdrop {
+  animation: backdrop-in 200ms ease-out both;
+}
+
+.player[data-closing="true"] {
+  pointer-events: none;
+  animation: player-out 160ms ease-in both;
+}
+
+.player[data-closing="true"]::backdrop {
+  animation: backdrop-out 160ms ease-in both;
+}
+
+@keyframes player-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes player-out {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: translateY(6px) scale(0.99); }
+}
+
+@keyframes backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes backdrop-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .player[open],
+  .player[open]::backdrop {
+    animation-duration: 1ms;
+  }
+}
+
+.rail {
+  scrollbar-width: none;
+}
+
+.reel {
+  display: flex;
+  flex: 0 0 auto;
+  gap: clamp(12px, 2vw, 26px);
+  padding: 4px clamp(12px, 2vw, 26px) 6px 0;
+}
+
+.reelItem {
+  width: clamp(128px, 17vw, 226px);
+}
+
+.reelItem[data-slot="0"] { margin-top: 28px; }
+.reelItem[data-slot="1"] { margin-top: 0; }
+.reelItem[data-slot="2"] { margin-top: 47px; }
+.reelItem[data-slot="3"] { margin-top: 16px; }
+.reelItem[data-slot="4"] { margin-top: 37px; }
+.reelItem[data-slot="5"] { margin-top: 8px; }
+.reelItem[data-slot="6"] { margin-top: 55px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .motionControl,
+  .reel[aria-hidden="true"] {
+    display: none;
+  }
+}
+
+@media (pointer: fine) {
+  .rail,
+  .rail button {
+    cursor: grab;
+    user-select: none;
+  }
+
+  .rail[data-dragging="true"],
+  .rail[data-dragging="true"] button {
+    cursor: grabbing;
+  }
+}

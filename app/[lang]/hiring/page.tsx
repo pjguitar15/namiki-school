@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { HiringPageView } from "../../hiring/page";
+import { HiringPageView } from "../../views/HiringPageView";
 import type { LanguageCode } from "../../constants/content";
 import { createPageMetadata } from "../../constants/seo";
 
